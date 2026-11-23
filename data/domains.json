@@ -621,7 +621,7 @@
  },
  "modsecurity": {
   "domain": "modsecurity.org",
-  "status": 0
+  "status": 200
  },
  "mosyle-fuse": {
   "domain": "mosyle.com",
@@ -673,7 +673,7 @@
  },
  "one-identity-safeguard": {
   "domain": "oneidentity.com",
-  "status": 202
+  "status": 200
  },
  "onelogin-identity": {
   "domain": "onelogin.com",
@@ -857,7 +857,7 @@
  },
  "skyhigh-dlp": {
   "domain": "skyhighsecurity.com",
-  "status": 200
+  "status": 403
  },
  "smallstep-cert": {
   "domain": "smallstep.com",

@@ -103,7 +103,7 @@
   "peer_markets": [],
   "slug": "azure-api-management",
   "wave": [
-   "DevOps Platforms"
+   "Public Cloud Platforms"
   ]
  },
  "azure-devops": {
@@ -121,7 +121,7 @@
   "peer_markets": [],
   "slug": "azure-devops",
   "wave": [
-   "DevOps Platforms"
+   "Public Cloud Platforms"
   ]
  },
  "azure-key-vault": {
@@ -139,7 +139,7 @@
   "peer_markets": [],
   "slug": "azure-key-vault",
   "wave": [
-   "DevOps Platforms"
+   "Public Cloud Platforms"
   ]
  },
  "azure-migrate": {
@@ -157,7 +157,7 @@
   "peer_markets": [],
   "slug": "azure-migrate",
   "wave": [
-   "DevOps Platforms"
+   "Public Cloud Platforms"
   ]
  },
  "beyondtrust": {
@@ -265,8 +265,6 @@
   "peer_markets": [],
   "slug": "crowdstrike-falcon",
   "wave": [
-   "Attack Surface Management Solutions",
-   "Cybersecurity Incident Response Services",
    "Extended Detection and Response",
    "External Threat Intelligence Service Providers",
    "Managed Detection and Response Services",
@@ -294,7 +292,7 @@
  },
  "datadog-monitoring": {
   "mq": [
-   "Digital Experience Monitoring",
+   "Observability Pipelines",
    "Observability Platforms"
   ],
   "name": "Datadog",
@@ -374,6 +372,8 @@
  },
  "exabeam-fusion": {
   "mq": [
+   "SIEM nine times before its merger with Exabeam in",
+   "SIEM report here",
    "Security Information and Event Management"
   ],
   "name": "Exabeam Fusion SIEM",
@@ -427,6 +427,7 @@
    "Email Security",
    "Hybrid Mesh Firewall",
    "SASE Platforms",
+   "SD-WAN",
    "Security Information and Event Management"
   ],
   "name": "Fortinet FortiDeceptor",
@@ -439,6 +440,7 @@
    "Email Security",
    "Hybrid Mesh Firewall",
    "SASE Platforms",
+   "SD-WAN",
    "Security Information and Event Management"
   ],
   "name": "FortiNAC",
@@ -451,6 +453,7 @@
    "Email Security",
    "Hybrid Mesh Firewall",
    "SASE Platforms",
+   "SD-WAN",
    "Security Information and Event Management"
   ],
   "name": "Fortinet FortiGate",
@@ -551,15 +554,6 @@
    "External Threat Intelligence Services"
   ]
  },
- "kong-konnect": {
-  "mq": [],
-  "name": "Kong Konnect",
-  "peer_markets": [],
-  "slug": "kong-konnect",
-  "wave": [
-   "API Management Software"
-  ]
- },
  "logicgate-risk-cloud": {
   "mq": [
    "GRC Tools"
@@ -586,17 +580,8 @@
   "peer_markets": [],
   "slug": "microsoft-sentinel",
   "wave": [
-   "DevOps Platforms"
+   "Public Cloud Platforms"
   ]
- },
- "netwitness-siem": {
-  "mq": [
-   "Network Detection and Response"
-  ],
-  "name": "NetWitness SIEM",
-  "peer_markets": [],
-  "slug": "netwitness-siem",
-  "wave": []
  },
  "octopus-deploy-config": {
   "mq": [],
@@ -609,8 +594,7 @@
  },
  "okta": {
   "mq": [
-   "Access Management",
-   "Customer Identity and Access Management"
+   "Access Management"
   ],
   "name": "Okta Identity Cloud",
   "peer_markets": [],
@@ -687,17 +671,6 @@
   "slug": "saviynt-iga",
   "wave": []
  },
- "skyhigh-dlp": {
-  "mq": [],
-  "name": "Skyhigh Security DLP",
-  "peer_markets": [
-   "security-service-edge"
-  ],
-  "slug": "skyhigh-dlp",
-  "wave": [
-   "Cloud Workload Security"
-  ]
- },
  "snyk": {
   "mq": [],
   "name": "Snyk",
@@ -716,20 +689,6 @@
   "peer_markets": [],
   "slug": "sonarqube",
   "wave": []
- },
- "splunk-soar": {
-  "mq": [
-   "Security Information and Event Management"
-  ],
-  "name": "Splunk SOAR",
-  "peer_markets": [
-   "observability-platforms",
-   "security-information-event-management"
-  ],
-  "slug": "splunk-soar",
-  "wave": [
-   "Security Analytics Platforms"
-  ]
  },
  "tenable-one": {
   "mq": [
