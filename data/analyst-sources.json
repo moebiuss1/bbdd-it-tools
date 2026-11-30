@@ -259,7 +259,8 @@
  },
  "crowdstrike-falcon": {
   "mq": [
-   "Endpoint Protection"
+   "Endpoint Protection",
+   "Integrated Security Operations Center Systems"
   ],
   "name": "CrowdStrike Falcon",
   "peer_markets": [],
@@ -690,6 +691,20 @@
   "slug": "sonarqube",
   "wave": []
  },
+ "splunk-soar": {
+  "mq": [
+   "Security Information and Event Management"
+  ],
+  "name": "Splunk SOAR",
+  "peer_markets": [
+   "observability-platforms",
+   "security-information-event-management"
+  ],
+  "slug": "splunk-soar",
+  "wave": [
+   "Security Analytics Platforms"
+  ]
+ },
  "tenable-one": {
   "mq": [
    "Exposure Assessment Platforms"
@@ -724,17 +739,6 @@
    "network-detection-and-response"
   ],
   "slug": "vectra-ai",
-  "wave": []
- },
- "veeam-backup": {
-  "mq": [
-   "Backup and Data Protection Platforms",
-   "Data Center Backup & Recovery Solutions from",
-   "Data Protection Leader in The Forrester Wave"
-  ],
-  "name": "Veeam Backup & Replication",
-  "peer_markets": [],
-  "slug": "veeam-backup",
   "wave": []
  },
  "versa-networks": {

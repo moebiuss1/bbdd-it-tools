@@ -913,11 +913,11 @@
  },
  "splunk-itsi": {
   "domain": "splunk.com",
-  "status": 200
+  "status": 403
  },
  "splunk-soar": {
   "domain": "splunk.com",
-  "status": 200
+  "status": 403
  },
  "sumo-logic-cloud-siem": {
   "domain": "sumologic.com",

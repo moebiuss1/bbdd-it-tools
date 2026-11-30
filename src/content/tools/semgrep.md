@@ -35,7 +35,7 @@ sources:
 - https://en.wikipedia.org/wiki/Semgrep
 - https://github.com/semgrep/semgrep
 first_added: 2026-08-14
-last_verified: '2026-11-23'
+last_verified: '2026-11-30'
 logo: /logos/semgrep.png
 needs_review: false
 ---
