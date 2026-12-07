@@ -1,6 +1,8 @@
 {
  "abnormal-security": {
-  "mq": [],
+  "mq": [
+   "Email Security"
+  ],
   "name": "Abnormal Security",
   "peer_markets": [],
   "slug": "abnormal-security",
@@ -26,66 +28,6 @@
   "name": "AvePoint Cloud Backup",
   "peer_markets": [],
   "slug": "avepoint-cloud-backup",
-  "wave": []
- },
- "aws-application-migration-service": {
-  "mq": [
-   "SCPS AI for Small Businesses Solutions designed for your business",
-   "Strategic Cloud Platform Services"
-  ],
-  "name": "AWS Application Migration Service",
-  "peer_markets": [],
-  "slug": "aws-application-migration-service",
-  "wave": []
- },
- "aws-cloudhsm": {
-  "mq": [
-   "SCPS AI for Small Businesses Solutions designed for your business",
-   "Strategic Cloud Platform Services"
-  ],
-  "name": "AWS CloudHSM",
-  "peer_markets": [],
-  "slug": "aws-cloudhsm",
-  "wave": []
- },
- "aws-elastic-load-balancing": {
-  "mq": [
-   "SCPS AI for Small Businesses Solutions designed for your business",
-   "Strategic Cloud Platform Services"
-  ],
-  "name": "AWS Elastic Load Balancing",
-  "peer_markets": [],
-  "slug": "aws-elastic-load-balancing",
-  "wave": []
- },
- "aws-key-management-service-kms": {
-  "mq": [
-   "SCPS AI for Small Businesses Solutions designed for your business",
-   "Strategic Cloud Platform Services"
-  ],
-  "name": "AWS Key Management Service (KMS)",
-  "peer_markets": [],
-  "slug": "aws-key-management-service-kms",
-  "wave": []
- },
- "aws-sam": {
-  "mq": [
-   "SCPS AI for Small Businesses Solutions designed for your business",
-   "Strategic Cloud Platform Services"
-  ],
-  "name": "AWS Serverless Application Model (SAM)",
-  "peer_markets": [],
-  "slug": "aws-sam",
-  "wave": []
- },
- "aws-waf": {
-  "mq": [
-   "SCPS AI for Small Businesses Solutions designed for your business",
-   "Strategic Cloud Platform Services"
-  ],
-  "name": "AWS WAF",
-  "peer_markets": [],
-  "slug": "aws-waf",
   "wave": []
  },
  "azure-api-management": {
@@ -214,7 +156,9 @@
   ]
  },
  "checkmarx-one": {
-  "mq": [],
+  "mq": [
+   "Application Security Testing"
+  ],
   "name": "Checkmarx One",
   "peer_markets": [
    "application-security-testing"
@@ -233,6 +177,15 @@
    "security-service-edge"
   ],
   "slug": "cisco-umbrella",
+  "wave": []
+ },
+ "code42-insider-risk": {
+  "mq": [
+   "Email Security"
+  ],
+  "name": "Mimecast Incydr",
+  "peer_markets": [],
+  "slug": "code42-insider-risk",
   "wave": []
  },
  "commvault-cloud": {
@@ -259,13 +212,14 @@
  },
  "crowdstrike-falcon": {
   "mq": [
-   "Endpoint Protection",
-   "Integrated Security Operations Center Systems"
+   "Integrated Security Operations Center Systems",
+   "Security Information and Event Management"
   ],
   "name": "CrowdStrike Falcon",
   "peer_markets": [],
   "slug": "crowdstrike-falcon",
   "wave": [
+   "Attack Surface Management Solutions",
    "Extended Detection and Response",
    "External Threat Intelligence Service Providers",
    "Managed Detection and Response Services",
@@ -291,8 +245,18 @@
   "slug": "cyware-orchestrate",
   "wave": []
  },
+ "darktrace": {
+  "mq": [
+   "Email Security"
+  ],
+  "name": "Darktrace DETECT",
+  "peer_markets": [],
+  "slug": "darktrace",
+  "wave": []
+ },
  "datadog-monitoring": {
   "mq": [
+   "Cloud and AI Financial Management Tools",
    "Observability Pipelines",
    "Observability Platforms"
   ],
@@ -335,7 +299,8 @@
   "peer_markets": [],
   "slug": "dynatrace",
   "wave": [
-   "AIOps Platforms"
+   "AIOps Platforms",
+   "Artificial Intelligence for IT Operations"
   ]
  },
  "elastic-defend": {
@@ -427,8 +392,8 @@
   "mq": [
    "Email Security",
    "Hybrid Mesh Firewall",
+   "Integrated Security Operations Center",
    "SASE Platforms",
-   "SD-WAN",
    "Security Information and Event Management"
   ],
   "name": "Fortinet FortiDeceptor",
@@ -440,8 +405,8 @@
   "mq": [
    "Email Security",
    "Hybrid Mesh Firewall",
+   "Integrated Security Operations Center",
    "SASE Platforms",
-   "SD-WAN",
    "Security Information and Event Management"
   ],
   "name": "FortiNAC",
@@ -453,8 +418,8 @@
   "mq": [
    "Email Security",
    "Hybrid Mesh Firewall",
+   "Integrated Security Operations Center",
    "SASE Platforms",
-   "SD-WAN",
    "Security Information and Event Management"
   ],
   "name": "Fortinet FortiGate",
@@ -555,6 +520,15 @@
    "External Threat Intelligence Services"
   ]
  },
+ "knowbe4-awareness": {
+  "mq": [
+   "Email Security"
+  ],
+  "name": "KnowBe4",
+  "peer_markets": [],
+  "slug": "knowbe4-awareness",
+  "wave": []
+ },
  "logicgate-risk-cloud": {
   "mq": [
    "GRC Tools"
@@ -584,22 +558,13 @@
    "Public Cloud Platforms"
   ]
  },
- "octopus-deploy-config": {
-  "mq": [],
-  "name": "Octopus Deploy",
-  "peer_markets": [
-   "devops-platforms"
-  ],
-  "slug": "octopus-deploy-config",
-  "wave": []
- },
- "okta": {
+ "mimecast-email": {
   "mq": [
-   "Access Management"
+   "Email Security"
   ],
-  "name": "Okta Identity Cloud",
+  "name": "Mimecast Email Security",
   "peer_markets": [],
-  "slug": "okta",
+  "slug": "mimecast-email",
   "wave": []
  },
  "one-identity-safeguard": {
@@ -645,7 +610,7 @@
  "rapid7-insightconnect": {
   "mq": [
    "Exposure Assessment Platforms",
-   "Security Information and Event Management"
+   "Integrated Security Operations Center Systems"
   ],
   "name": "Rapid7 InsightConnect",
   "peer_markets": [],
@@ -662,15 +627,6 @@
   "wave": [
    "Third-Party Risk Management Platforms"
   ]
- },
- "saviynt-iga": {
-  "mq": [
-   "Privileged Access Management"
-  ],
-  "name": "Saviynt IGA",
-  "peer_markets": [],
-  "slug": "saviynt-iga",
-  "wave": []
  },
  "snyk": {
   "mq": [],
@@ -691,20 +647,6 @@
   "slug": "sonarqube",
   "wave": []
  },
- "splunk-soar": {
-  "mq": [
-   "Security Information and Event Management"
-  ],
-  "name": "Splunk SOAR",
-  "peer_markets": [
-   "observability-platforms",
-   "security-information-event-management"
-  ],
-  "slug": "splunk-soar",
-  "wave": [
-   "Security Analytics Platforms"
-  ]
- },
  "tenable-one": {
   "mq": [
    "Exposure Assessment Platforms"
@@ -713,7 +655,6 @@
   "peer_markets": [
    "cloud-native-application-protection-platforms",
    "exposure-assessment-platforms",
-   "it-security",
    "software-supply-chain-security",
    "vulnerability-assessment"
   ],
@@ -756,11 +697,11 @@
   ]
  },
  "wallix-bastion": {
-  "mq": [
-   "PAM. WALLIX ACADEMY FREE TRIAL IAG IDAAS PAM English Deutsch"
-  ],
+  "mq": [],
   "name": "WALLIX Bastion",
-  "peer_markets": [],
+  "peer_markets": [
+   "privileged-access-management"
+  ],
   "slug": "wallix-bastion",
   "wave": [
    "Privileged Identity Management"
