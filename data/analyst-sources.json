@@ -148,7 +148,6 @@
    "Cloud Workload Security",
    "Endpoint Detection and Response",
    "Enterprise Email Security",
-   "Enterprise Firewall Solutions",
    "Enterprise Firewalls",
    "Mobile Threat Protection",
    "Zero Trust Platform Providers",
@@ -427,6 +426,27 @@
   "slug": "fortinet-fortigate",
   "wave": []
  },
+ "google-cloud-kms": {
+  "mq": [],
+  "name": "Google Cloud KMS",
+  "peer_markets": [],
+  "slug": "google-cloud-kms",
+  "wave": [
+   "AI Foundation Models for Language",
+   "AI Infrastructure Solutions",
+   "AI Platforms",
+   "AI/ML Platforms",
+   "Cloud Data Warehouses",
+   "Cybersecurity Incident Response Services",
+   "Data Lakehouses",
+   "Data Management for Analytics Platforms",
+   "IaaS Platform Native Security",
+   "Public Cloud Container Platforms",
+   "Security Analytics Platforms",
+   "Translytical Data Platforms",
+   "rester recognizes Google as a Leader"
+  ]
+ },
  "grafana": {
   "mq": [
    "Observability Platforms"
@@ -585,17 +605,6 @@
   "slug": "onetrust",
   "wave": []
  },
- "ping-identity": {
-  "mq": [],
-  "name": "Ping Identity",
-  "peer_markets": [],
-  "slug": "ping-identity",
-  "wave": [
-   "CIAM style bg-pattern",
-   "Customer Identity and Access Management",
-   "Customer Identity and Access Management Solutions"
-  ]
- },
  "qualys-vmdr": {
   "mq": [],
   "name": "Qualys VMDR",
@@ -646,6 +655,34 @@
   "peer_markets": [],
   "slug": "sonarqube",
   "wave": []
+ },
+ "splunk-itsi": {
+  "mq": [
+   "Security Information and Event Management"
+  ],
+  "name": "Splunk IT Service Intelligence (ITSI)",
+  "peer_markets": [
+   "observability-platforms",
+   "security-information-event-management"
+  ],
+  "slug": "splunk-itsi",
+  "wave": [
+   "Security Analytics Platforms"
+  ]
+ },
+ "splunk-soar": {
+  "mq": [
+   "Security Information and Event Management"
+  ],
+  "name": "Splunk SOAR",
+  "peer_markets": [
+   "observability-platforms",
+   "security-information-event-management"
+  ],
+  "slug": "splunk-soar",
+  "wave": [
+   "Security Analytics Platforms"
+  ]
  },
  "tenable-one": {
   "mq": [

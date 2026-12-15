@@ -305,7 +305,7 @@
  },
  "digital-guardian-dlp": {
   "domain": "fortra.com",
-  "status": 403
+  "status": 200
  },
  "diligent-highbond": {
   "domain": "diligent.com",
@@ -784,7 +784,7 @@
   "status": 200
  },
  "sagan-ids": {
-  "domain": "sagan.io",
+  "domain": "github.com",
   "status": 200
  },
  "sailpoint": {
@@ -917,7 +917,7 @@
  },
  "splunk-soar": {
   "domain": "splunk.com",
-  "status": 200
+  "status": 403
  },
  "sumo-logic-cloud-siem": {
   "domain": "sumologic.com",
@@ -925,7 +925,7 @@
  },
  "suricata": {
   "domain": "suricata.io",
-  "status": 200
+  "status": 0
  },
  "swimlane-turbine": {
   "domain": "swimlane.com",
