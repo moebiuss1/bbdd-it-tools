@@ -32,9 +32,10 @@ tags:
 - automatizacion
 slug: aws-key-management-service-kms
 first_added: 2026-08-07
-last_verified: '2026-12-15'
+last_verified: '2026-12-21'
 needs_review: false
-sources: []
+sources:
+- https://www.gartner.com/reviews/market/public-cloud-iaas
 market_rank:
   key-managers: 1
   secrets-management: 1

@@ -673,11 +673,11 @@
  },
  "one-identity-safeguard": {
   "domain": "oneidentity.com",
-  "status": 200
+  "status": 202
  },
  "onelogin-identity": {
   "domain": "onelogin.com",
-  "status": 202
+  "status": 200
  },
  "onetrust": {
   "domain": "onetrust.com",
@@ -849,11 +849,11 @@
  },
  "servicenow-grc": {
   "domain": "servicenow.com",
-  "status": 0
+  "status": 403
  },
  "servicenow-itam": {
   "domain": "servicenow.com",
-  "status": 0
+  "status": 403
  },
  "skyhigh-dlp": {
   "domain": "skyhighsecurity.com",
@@ -1061,7 +1061,7 @@
  },
  "zeek-ids": {
   "domain": "zeek.org",
-  "status": 200
+  "status": 403
  },
  "zerto": {
   "domain": "zerto.com",

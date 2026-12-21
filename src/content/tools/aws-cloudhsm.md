@@ -31,6 +31,7 @@ market_rank:
   key-managers: 7
 sources:
 - https://docs.aws.amazon.com/cloudhsm/latest/userguide/introduction.html
+- https://www.gartner.com/reviews/market/public-cloud-iaas
 first_added: 2026-08-10
 last_verified: '2026-08-12'
 needs_review: false

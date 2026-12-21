@@ -30,15 +30,77 @@
   "slug": "avepoint-cloud-backup",
   "wave": []
  },
+ "aws-application-migration-service": {
+  "mq": [
+   "AI Application Development Platforms AWS positioned as Leader in"
+  ],
+  "name": "AWS Application Migration Service",
+  "peer_markets": [
+   "public-cloud-iaas"
+  ],
+  "slug": "aws-application-migration-service",
+  "wave": []
+ },
+ "aws-cloudhsm": {
+  "mq": [
+   "AI Application Development Platforms AWS positioned as Leader in"
+  ],
+  "name": "AWS CloudHSM",
+  "peer_markets": [
+   "public-cloud-iaas"
+  ],
+  "slug": "aws-cloudhsm",
+  "wave": []
+ },
+ "aws-elastic-load-balancing": {
+  "mq": [
+   "AI Application Development Platforms AWS positioned as Leader in"
+  ],
+  "name": "AWS Elastic Load Balancing",
+  "peer_markets": [
+   "public-cloud-iaas"
+  ],
+  "slug": "aws-elastic-load-balancing",
+  "wave": []
+ },
+ "aws-key-management-service-kms": {
+  "mq": [
+   "AI Application Development Platforms AWS positioned as Leader in"
+  ],
+  "name": "AWS Key Management Service (KMS)",
+  "peer_markets": [
+   "public-cloud-iaas"
+  ],
+  "slug": "aws-key-management-service-kms",
+  "wave": []
+ },
+ "aws-sam": {
+  "mq": [
+   "AI Application Development Platforms AWS positioned as Leader in"
+  ],
+  "name": "AWS Serverless Application Model (SAM)",
+  "peer_markets": [
+   "public-cloud-iaas"
+  ],
+  "slug": "aws-sam",
+  "wave": []
+ },
+ "aws-waf": {
+  "mq": [
+   "AI Application Development Platforms AWS positioned as Leader in"
+  ],
+  "name": "AWS WAF",
+  "peer_markets": [
+   "public-cloud-iaas"
+  ],
+  "slug": "aws-waf",
+  "wave": []
+ },
  "azure-api-management": {
   "mq": [
-   "Cloud Database Management Systems",
-   "Cloud-Native Application Platforms",
    "Container Management",
-   "Data Science and Machine Learning Platforms",
-   "Desktop as a Service",
-   "Distributed Hybrid Infrastructure",
-   "Integration Platform as a Service",
+   "Global Industrial AIoT Platforms",
+   "Server Virtualization Platforms",
    "Strategic Cloud Platform Services"
   ],
   "name": "Azure API Management",
@@ -50,13 +112,9 @@
  },
  "azure-devops": {
   "mq": [
-   "Cloud Database Management Systems",
-   "Cloud-Native Application Platforms",
    "Container Management",
-   "Data Science and Machine Learning Platforms",
-   "Desktop as a Service",
-   "Distributed Hybrid Infrastructure",
-   "Integration Platform as a Service",
+   "Global Industrial AIoT Platforms",
+   "Server Virtualization Platforms",
    "Strategic Cloud Platform Services"
   ],
   "name": "Azure DevOps",
@@ -68,13 +126,9 @@
  },
  "azure-key-vault": {
   "mq": [
-   "Cloud Database Management Systems",
-   "Cloud-Native Application Platforms",
    "Container Management",
-   "Data Science and Machine Learning Platforms",
-   "Desktop as a Service",
-   "Distributed Hybrid Infrastructure",
-   "Integration Platform as a Service",
+   "Global Industrial AIoT Platforms",
+   "Server Virtualization Platforms",
    "Strategic Cloud Platform Services"
   ],
   "name": "Azure Key Vault",
@@ -86,13 +140,9 @@
  },
  "azure-migrate": {
   "mq": [
-   "Cloud Database Management Systems",
-   "Cloud-Native Application Platforms",
    "Container Management",
-   "Data Science and Machine Learning Platforms",
-   "Desktop as a Service",
-   "Distributed Hybrid Infrastructure",
-   "Integration Platform as a Service",
+   "Global Industrial AIoT Platforms",
+   "Server Virtualization Platforms",
    "Strategic Cloud Platform Services"
   ],
   "name": "Azure Migrate",
@@ -169,6 +219,27 @@
    "for SAST"
   ]
  },
+ "chronicle-soar": {
+  "mq": [],
+  "name": "Google SecOps SOAR",
+  "peer_markets": [],
+  "slug": "chronicle-soar",
+  "wave": [
+   "AI Foundation Models for Language",
+   "AI Infrastructure Solutions",
+   "AI Platforms",
+   "AI/ML Platforms",
+   "Cloud Data Warehouses",
+   "Cybersecurity Incident Response Services",
+   "Data Lakehouses",
+   "Data Management for Analytics Platforms",
+   "IaaS Platform Native Security",
+   "Public Cloud Container Platforms",
+   "Security Analytics Platforms",
+   "Translytical Data Platforms",
+   "rester recognizes Google as a Leader"
+  ]
+ },
  "cisco-umbrella": {
   "mq": [],
   "name": "Cisco Umbrella",
@@ -218,7 +289,6 @@
   "peer_markets": [],
   "slug": "crowdstrike-falcon",
   "wave": [
-   "Attack Surface Management Solutions",
    "Extended Detection and Response",
    "External Threat Intelligence Service Providers",
    "Managed Detection and Response Services",
@@ -426,6 +496,27 @@
   "slug": "fortinet-fortigate",
   "wave": []
  },
+ "google-apigee": {
+  "mq": [],
+  "name": "Google Apigee",
+  "peer_markets": [],
+  "slug": "google-apigee",
+  "wave": [
+   "AI Foundation Models for Language",
+   "AI Infrastructure Solutions",
+   "AI Platforms",
+   "AI/ML Platforms",
+   "Cloud Data Warehouses",
+   "Cybersecurity Incident Response Services",
+   "Data Lakehouses",
+   "Data Management for Analytics Platforms",
+   "IaaS Platform Native Security",
+   "Public Cloud Container Platforms",
+   "Security Analytics Platforms",
+   "Translytical Data Platforms",
+   "rester recognizes Google as a Leader"
+  ]
+ },
  "google-cloud-kms": {
   "mq": [],
   "name": "Google Cloud KMS",
@@ -488,6 +579,46 @@
    "network-detection-and-response"
   ],
   "slug": "hillstone-ips",
+  "wave": []
+ },
+ "ibm-api-connect": {
+  "mq": [
+   "Cloud and AI Financial Management Tools",
+   "Cloud and AI Financial Management Tools Start free trial Gartner"
+  ],
+  "name": "IBM API Connect",
+  "peer_markets": [],
+  "slug": "ibm-api-connect",
+  "wave": []
+ },
+ "ibm-openpages": {
+  "mq": [
+   "Cloud and AI Financial Management Tools",
+   "Cloud and AI Financial Management Tools Start free trial Gartner"
+  ],
+  "name": "IBM OpenPages",
+  "peer_markets": [],
+  "slug": "ibm-openpages",
+  "wave": []
+ },
+ "ibm-qradar": {
+  "mq": [
+   "Cloud and AI Financial Management Tools",
+   "Cloud and AI Financial Management Tools Start free trial Gartner"
+  ],
+  "name": "IBM QRadar",
+  "peer_markets": [],
+  "slug": "ibm-qradar",
+  "wave": []
+ },
+ "ibm-watsonx-governance": {
+  "mq": [
+   "Cloud and AI Financial Management Tools",
+   "Cloud and AI Financial Management Tools Start free trial Gartner"
+  ],
+  "name": "IBM watsonx.governance",
+  "peer_markets": [],
+  "slug": "ibm-watsonx-governance",
   "wave": []
  },
  "imperva-waf": {
@@ -562,13 +693,9 @@
  },
  "microsoft-sentinel": {
   "mq": [
-   "Cloud Database Management Systems",
-   "Cloud-Native Application Platforms",
    "Container Management",
-   "Data Science and Machine Learning Platforms",
-   "Desktop as a Service",
-   "Distributed Hybrid Infrastructure",
-   "Integration Platform as a Service",
+   "Global Industrial AIoT Platforms",
+   "Server Virtualization Platforms",
    "Strategic Cloud Platform Services"
   ],
   "name": "Microsoft Sentinel",
@@ -586,6 +713,16 @@
   "peer_markets": [],
   "slug": "mimecast-email",
   "wave": []
+ },
+ "mulesoft-anypoint": {
+  "mq": [],
+  "name": "MuleSoft Anypoint Platform",
+  "peer_markets": [],
+  "slug": "mulesoft-anypoint",
+  "wave": [
+   "Agent Fabric",
+   "Agentic Control Plane Solutions"
+  ]
  },
  "one-identity-safeguard": {
   "mq": [
@@ -633,9 +770,7 @@
   "name": "RSA Archer",
   "peer_markets": [],
   "slug": "rsa-archer",
-  "wave": [
-   "Third-Party Risk Management Platforms"
-  ]
+  "wave": []
  },
  "snyk": {
   "mq": [],
@@ -643,7 +778,8 @@
   "peer_markets": [],
   "slug": "snyk",
   "wave": [
-   "Agentic Development Security Tools"
+   "Agentic Development Security Tools",
+   "report"
   ]
  },
  "sonarqube": {
@@ -666,20 +802,6 @@
    "security-information-event-management"
   ],
   "slug": "splunk-itsi",
-  "wave": [
-   "Security Analytics Platforms"
-  ]
- },
- "splunk-soar": {
-  "mq": [
-   "Security Information and Event Management"
-  ],
-  "name": "Splunk SOAR",
-  "peer_markets": [
-   "observability-platforms",
-   "security-information-event-management"
-  ],
-  "slug": "splunk-soar",
   "wave": [
    "Security Analytics Platforms"
   ]

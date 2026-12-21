@@ -32,6 +32,8 @@ first_added: &id001 2026-08-14
 last_verified: *id001
 logo: /logos/aws-sam.png
 needs_review: false
+sources:
+- https://www.gartner.com/reviews/market/public-cloud-iaas
 ---
 
 SAM es una extensión de CloudFormation especializada en cargas serverless. Los tipos abreviados de función, API, tabla y máquina de estados se expanden en el conjunto completo de recursos, roles y permisos que harían falta escribir a mano, lo que reduce drásticamente el tamaño y los errores de la plantilla.

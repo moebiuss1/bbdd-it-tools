@@ -35,6 +35,8 @@ first_added: &id001 2026-08-14
 last_verified: *id001
 logo: /logos/aws-application-migration-service.png
 needs_review: false
+sources:
+- https://www.gartner.com/reviews/market/public-cloud-iaas
 ---
 
 El servicio instala un agente en el servidor de origen —físico, virtual o en otra nube— y replica sus discos de forma continua a un área de espera en AWS, sin detener la carga de trabajo. Cuando la réplica está al día, se puede lanzar una instancia de prueba aislada para validar que la aplicación arranca y funciona, tantas veces como haga falta.
