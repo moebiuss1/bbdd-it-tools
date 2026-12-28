@@ -4039,6 +4039,26 @@
       "source_type": "github",
       "source_url": "https://github.com/GoutamHX/MAXXRAT",
       "mention_context": "152 estrellas en GitHub"
+    },
+    "patronus-ai": {
+      "name": "patronus-ai",
+      "slug": "patronus-ai",
+      "category": "dlp",
+      "website": "https://parkeroleg.github.io/patronus-ai/",
+      "description": "Patronus AI; LLM evaluation and guardrails platform for AI teams; automated red-teaming, hallucination detection and PII compliance checks.",
+      "source_type": "github",
+      "source_url": "https://github.com/parkeroleg/patronus-ai",
+      "mention_context": "459 estrellas en GitHub"
+    },
+    "mdm-bypass": {
+      "name": "mdm-bypass",
+      "slug": "mdm-bypass",
+      "category": "mdm",
+      "website": "https://github.com/Beigelunatackle61/mdm-bypass",
+      "description": "Master Data Management (MDM) Utility 2026 pre-configured environment for secure, automated workstation deployment and efficient local...",
+      "source_type": "github",
+      "source_url": "https://github.com/Beigelunatackle61/mdm-bypass",
+      "mention_context": "209 estrellas en GitHub"
     }
   },
   "mention_counts": {
@@ -4046,268 +4066,268 @@
       "github": 4
     },
     "thefatrat": {
-      "github": 21
+      "github": 22
     },
     "clamav": {
-      "github": 21
+      "github": 22
     },
     "loki": {
-      "github": 21
+      "github": 22
     },
     "apkid": {
-      "github": 21
+      "github": 22
     },
     "illacceptanything": {
-      "github": 21
+      "github": 22
     },
     "winpayloads": {
-      "github": 21
+      "github": 22
     },
     "chimera": {
-      "github": 21
+      "github": 22
     },
     "hrconvert2": {
-      "github": 21
+      "github": 22
     },
     "ai-gateway": {
-      "github": 21
+      "github": 22
     },
     "apiops": {
       "github": 17
     },
     "crapi": {
-      "github": 21
+      "github": 22
     },
     "api-securityempire": {
-      "github": 21
+      "github": 22
     },
     "vuln-bank": {
-      "github": 21
+      "github": 22
     },
     "capital": {
-      "github": 21
+      "github": 22
     },
     "hoppscotch": {
-      "github": 21
+      "github": 22
     },
     "bruno": {
-      "github": 21
+      "github": 22
     },
     "cli": {
-      "github": 21
+      "github": 22
     },
     "mobile-security-framework-mobsf": {
-      "github": 41
+      "github": 43
     },
     "hurl": {
-      "github": 21
+      "github": 22
     },
     "keploy": {
-      "github": 21
+      "github": 22
     },
     "metersphere": {
-      "github": 21
+      "github": 22
     },
     "http-prompt": {
-      "github": 21
+      "github": 22
     },
     "karate": {
-      "github": 21
+      "github": 22
     },
     "xh": {
-      "github": 21
+      "github": 22
     },
     "arjun": {
-      "github": 21
+      "github": 22
     },
     "cypress-realworld-app": {
-      "github": 21
+      "github": 22
     },
     "applocker-guidance": {
-      "github": 21
+      "github": 22
     },
     "infisical": {
-      "github": 32
+      "github": 34
     },
     "docker-openvpn": {
-      "github": 21
+      "github": 22
     },
     "certificates": {
-      "github": 21
+      "github": 22
     },
     "boulder": {
-      "github": 21
+      "github": 22
     },
     "certipy": {
-      "github": 21
+      "github": 22
     },
     "automatedlab": {
-      "github": 21
+      "github": 22
     },
     "openvpn-install": {
-      "github": 21
+      "github": 22
     },
     "circl": {
-      "github": 21
+      "github": 22
     },
     "certify": {
-      "github": 21
+      "github": 22
     },
     "locksmith": {
-      "github": 21
+      "github": 22
     },
     "tongsuo": {
-      "github": 21
+      "github": 22
     },
     "debops": {
-      "github": 21
+      "github": 22
     },
     "pki-js": {
-      "github": 21
+      "github": 22
     },
     "certspotter": {
-      "github": 21
+      "github": 22
     },
     "ios-mcp": {
-      "github": 21
+      "github": 22
     },
     "hmdm-server": {
-      "github": 21
+      "github": 22
     },
     "hmdm-android": {
-      "github": 21
+      "github": 22
     },
     "agent-beacon": {
-      "github": 21
+      "github": 22
     },
     "sftpgo": {
-      "github": 21
+      "github": 22
     },
     "aws-mfa": {
-      "github": 21
+      "github": 22
     },
     "client": {
-      "github": 21
+      "github": 22
     },
     "aws-adfs": {
-      "github": 21
+      "github": 22
     },
     "adfsmfa": {
-      "github": 21
+      "github": 22
     },
     "one-time": {
-      "github": 21
+      "github": 22
     },
     "pig": {
-      "github": 21
+      "github": 22
     },
     "respounder": {
-      "github": 21
+      "github": 22
     },
     "community-id-spec": {
-      "github": 21
+      "github": 22
     },
     "pan-os-python": {
-      "github": 21
+      "github": 22
     },
     "pfsense": {
-      "github": 41
+      "github": 43
     },
     "iron-skillet": {
-      "github": 21
+      "github": 22
     },
     "opnsense": {
-      "github": 21
+      "github": 22
     },
     "warpgate": {
-      "github": 21
+      "github": 22
     },
     "entraops": {
-      "github": 21
+      "github": 22
     },
     "jit-groups": {
-      "github": 21
+      "github": 22
     },
     "epv-api-scripts": {
-      "github": 21
+      "github": 22
     },
     "azureprivilegediam": {
-      "github": 21
+      "github": 22
     },
     "restic": {
-      "github": 41
+      "github": 43
     },
     "duplicati": {
-      "github": 41
+      "github": 43
     },
     "kopia": {
-      "github": 41
+      "github": 43
     },
     "borg": {
-      "github": 41
+      "github": 43
     },
     "all-in-one": {
-      "github": 41
+      "github": 43
     },
     "velero": {
-      "github": 41
+      "github": 43
     },
     "wechatexporter": {
-      "github": 41
+      "github": 43
     },
     "elasticsearch-dump": {
-      "github": 41
+      "github": 43
     },
     "databasus": {
-      "github": 41
+      "github": 43
     },
     "android-databackup": {
-      "github": 41
+      "github": 43
     },
     "zerobyte": {
-      "github": 41
+      "github": 43
     },
     "ludusavi": {
-      "github": 41
+      "github": 43
     },
     "laravel-backup": {
       "github": 29
     },
     "gogs": {
-      "github": 21
+      "github": 22
     },
     "gitoxide": {
-      "github": 21
+      "github": 22
     },
     "libgit2": {
-      "github": 21
+      "github": 22
     },
     "jupytext": {
-      "github": 21
+      "github": 22
     },
     "clearml": {
-      "github": 21
+      "github": 22
     },
     "sparkleshare": {
-      "github": 21
+      "github": 22
     },
     "skillhub": {
-      "github": 21
+      "github": 22
     },
     "libgit2sharp": {
-      "github": 21
+      "github": 22
     },
     "sem": {
-      "github": 21
+      "github": 22
     },
     "straight-el": {
-      "github": 21
+      "github": 22
     },
     "nbdime": {
-      "github": 21
+      "github": 22
     },
     "docmd": {
-      "github": 15
+      "github": 16
     },
     "elfshaker": {
       "github": 12
@@ -4316,510 +4336,510 @@
       "github": 8
     },
     "cloud-custodian": {
-      "cncf": 21
+      "cncf": 22
     },
     "kubeedge": {
-      "cncf": 21
+      "cncf": 22
     },
     "metal3-io": {
-      "cncf": 21
+      "cncf": 22
     },
     "openyurt": {
-      "cncf": 21
+      "cncf": 22
     },
     "dragonfly": {
-      "cncf": 21
+      "cncf": 22
     },
     "harbor": {
-      "cncf": 21
+      "cncf": 22
     },
     "cert-manager": {
-      "cncf": 21
+      "cncf": 22
     },
     "confidential-containers": {
-      "cncf": 21
+      "cncf": 22
     },
     "falco": {
-      "cncf": 21
+      "cncf": 22
     },
     "in-toto": {
-      "cncf": 21
+      "cncf": 22
     },
     "keycloak": {
-      "cncf": 21
+      "cncf": 22
     },
     "kubescape": {
-      "cncf": 21
+      "cncf": 22
     },
     "kyverno": {
-      "cncf": 21
+      "cncf": 22
     },
     "notary-project": {
-      "cncf": 21
+      "cncf": 22
     },
     "open-policy-agent-opa": {
-      "cncf": 21
+      "cncf": 22
     },
     "openfga": {
-      "cncf": 21
+      "cncf": 22
     },
     "the-update-framework-tuf": {
-      "cncf": 21
+      "cncf": 22
     },
     "spiffe": {
-      "cncf": 21
+      "cncf": 22
     },
     "spire": {
-      "cncf": 21
+      "cncf": 22
     },
     "cubefs": {
-      "cncf": 21
+      "cncf": 22
     },
     "longhorn": {
-      "cncf": 21
+      "cncf": 22
     },
     "rook": {
-      "cncf": 21
+      "cncf": 22
     },
     "containerd": {
-      "cncf": 21
+      "cncf": 22
     },
     "cri-o": {
-      "cncf": 21
+      "cncf": 22
     },
     "lima": {
-      "cncf": 21
+      "cncf": 22
     },
     "cilium": {
-      "cncf": 21
+      "cncf": 22
     },
     "container-network-interface-cni": {
-      "cncf": 21
+      "cncf": 22
     },
     "crossplane": {
-      "cncf": 21
+      "cncf": 22
     },
     "fluid": {
-      "cncf": 21
+      "cncf": 22
     },
     "hami": {
-      "cncf": 21
+      "cncf": 22
     },
     "karmada": {
-      "cncf": 21
+      "cncf": 22
     },
     "keda": {
-      "cncf": 21
+      "cncf": 22
     },
     "knative": {
-      "cncf": 21
+      "cncf": 22
     },
     "kubeflow": {
-      "cncf": 21
+      "cncf": 22
     },
     "kubernetes": {
-      "cncf": 21
+      "cncf": 22
     },
     "volcano": {
-      "cncf": 21
+      "cncf": 22
     },
     "wasmcloud": {
-      "cncf": 21
+      "cncf": 22
     },
     "coredns": {
-      "cncf": 21
+      "cncf": 22
     },
     "etcd": {
-      "cncf": 21
+      "cncf": 22
     },
     "k8gb": {
-      "cncf": 21
+      "cncf": 22
     },
     "grpc": {
-      "cncf": 21
+      "cncf": 22
     },
     "contour": {
-      "cncf": 21
+      "cncf": 22
     },
     "envoy": {
-      "cncf": 21
+      "cncf": 22
     },
     "emissary-ingress": {
-      "cncf": 21
+      "cncf": 22
     },
     "istio": {
-      "cncf": 21
+      "cncf": 22
     },
     "linkerd": {
-      "cncf": 21
+      "cncf": 22
     },
     "tikv": {
-      "cncf": 21
+      "cncf": 22
     },
     "vitess": {
-      "cncf": 21
+      "cncf": 22
     },
     "cloudevents": {
-      "cncf": 21
+      "cncf": 22
     },
     "nats": {
-      "cncf": 21
+      "cncf": 22
     },
     "strimzi": {
-      "cncf": 21
+      "cncf": 22
     },
     "artifact-hub": {
-      "cncf": 21
+      "cncf": 22
     },
     "backstage": {
-      "cncf": 21
+      "cncf": 22
     },
     "buildpacks": {
-      "cncf": 21
+      "cncf": 22
     },
     "dapr": {
-      "cncf": 21
+      "cncf": 22
     },
     "helm": {
-      "cncf": 21
+      "cncf": 22
     },
     "kubevela": {
-      "cncf": 21
+      "cncf": 22
     },
     "kubevirt": {
-      "cncf": 21
+      "cncf": 22
     },
     "microcks": {
-      "cncf": 21
+      "cncf": 22
     },
     "operator-framework": {
-      "cncf": 21
+      "cncf": 22
     },
     "argo": {
-      "cncf": 21
+      "cncf": 22
     },
     "flux": {
-      "cncf": 21
+      "cncf": 22
     },
     "openkruise": {
-      "cncf": 21
+      "cncf": 22
     },
     "tekton": {
-      "cncf": 21
+      "cncf": 22
     },
     "flatcar-container-linux": {
-      "cncf": 21
+      "cncf": 22
     },
     "openfeature": {
-      "cncf": 21
+      "cncf": 22
     },
     "chaos-mesh": {
-      "cncf": 21
+      "cncf": 22
     },
     "litmus": {
-      "cncf": 21
+      "cncf": 22
     },
     "opencost": {
-      "cncf": 21,
-      "github": 20
+      "cncf": 22,
+      "github": 21
     },
     "cortex": {
-      "cncf": 21
+      "cncf": 22
     },
     "fluentd": {
-      "cncf": 21
+      "cncf": 22
     },
     "jaeger": {
-      "cncf": 21
+      "cncf": 22
     },
     "opentelemetry": {
-      "cncf": 21
+      "cncf": 22
     },
     "prometheus": {
-      "cncf": 21,
-      "github": 20
+      "cncf": 22,
+      "github": 21
     },
     "thanos": {
-      "cncf": 21
+      "cncf": 22
     },
     "kserve": {
-      "cncf": 21
+      "cncf": 22
     },
     "harness": {
-      "github": 20
+      "github": 21
     },
     "jenkins": {
-      "github": 20
+      "github": 21
     },
     "dagger": {
-      "github": 20
+      "github": 21
     },
     "volkswagen": {
-      "github": 20
+      "github": 21
     },
     "origin": {
-      "github": 20
+      "github": 21
     },
     "concourse": {
-      "github": 20
+      "github": 21
     },
     "gocd": {
-      "github": 20
+      "github": 21
     },
     "flagsmith": {
-      "github": 20
+      "github": 21
     },
     "buildbot": {
-      "github": 20
+      "github": 21
     },
     "moderncppstarter": {
-      "github": 20
+      "github": 21
     },
     "ftp-deploy-action": {
-      "github": 20
+      "github": 21
     },
     "cds": {
-      "github": 20
+      "github": 21
     },
     "infracost": {
-      "github": 20
+      "github": 21
     },
     "thebytebook": {
       "github": 9
     },
     "ec2instances-info": {
-      "github": 20
+      "github": 21
     },
     "krr": {
-      "github": 20
+      "github": 21
     },
     "ice": {
-      "github": 20
+      "github": 21
     },
     "openmeter": {
-      "github": 20
+      "github": 21
     },
     "optscale": {
-      "github": 20
+      "github": 21
     },
     "crane": {
-      "github": 20
+      "github": 21
     },
     "vscode-infracost": {
-      "github": 20
+      "github": 21
     },
     "cloudburn": {
-      "github": 20
+      "github": 21
     },
     "valqore": {
-      "github": 20
+      "github": 21
     },
     "azure-cost-cli": {
-      "github": 20
+      "github": 21
     },
     "openops": {
-      "github": 20
+      "github": 21
     },
     "imhex": {
-      "github": 20
+      "github": 21
     },
     "ruff": {
-      "github": 20
+      "github": 21
     },
     "shellcheck": {
-      "github": 20
+      "github": 21
     },
     "code-review-graph": {
-      "github": 20
+      "github": 21
     },
     "swiftlint": {
-      "github": 20
+      "github": 21
     },
     "php-parser": {
-      "github": 20
+      "github": 21
     },
     "semgrep": {
-      "github": 20
+      "github": 21
     },
     "infer": {
-      "github": 20
+      "github": 21
     },
     "bytecode-viewer": {
-      "github": 20
+      "github": 21
     },
     "ast-grep": {
-      "github": 20
+      "github": 21
     },
     "phpstan": {
-      "github": 20
+      "github": 21
     },
     "php-cs-fixer": {
-      "github": 17
+      "github": 18
     },
     "nacos": {
-      "github": 20
+      "github": 21
     },
     "apollo": {
-      "github": 20
+      "github": 21
     },
     "salt": {
-      "github": 20
+      "github": 21
     },
     "zookeeper": {
-      "github": 20
+      "github": 21
     },
     "fleet": {
       "github": 14
     },
     "pyinfra": {
-      "github": 20
+      "github": 21
     },
     "dynaconf": {
-      "github": 20
+      "github": 21
     },
     "mgmt": {
-      "github": 20
+      "github": 21
     },
     "koanf": {
-      "github": 20
+      "github": 21
     },
     "ghostty-config": {
-      "github": 20
+      "github": 21
     },
     "codex-keysmith": {
-      "github": 20
+      "github": 21
     },
     "config-rs": {
-      "github": 20
+      "github": 21
     },
     "habitat": {
-      "github": 20
+      "github": 21
     },
     "autorandr": {
-      "github": 20
+      "github": 21
     },
     "kcl": {
-      "github": 20
+      "github": 21
     },
     "tpotce": {
-      "github": 20
+      "github": 21
     },
     "cowrie": {
-      "github": 20
+      "github": 21
     },
     "hfish": {
-      "github": 20
+      "github": 21
     },
     "beelzebub": {
-      "github": 34
+      "github": 35
     },
     "pyrdp": {
-      "github": 20
+      "github": 21
     },
     "sshesame": {
-      "github": 20
+      "github": 21
     },
     "conpot": {
-      "github": 20
+      "github": 21
     },
     "acra": {
-      "github": 40
+      "github": 42
     },
     "honeytrap": {
-      "github": 20
+      "github": 21
     },
     "ehoney": {
-      "github": 20
+      "github": 21
     },
     "invisible-captcha": {
-      "github": 20
+      "github": 21
     },
     "hellpot": {
-      "github": 20
+      "github": 21
     },
     "ddos-rootsec": {
-      "github": 15
+      "github": 16
     },
     "gitleaks": {
-      "github": 20
+      "github": 21
     },
     "lazyfs": {
-      "github": 20
+      "github": 21
     },
     "gitlab-watchman": {
-      "github": 20
+      "github": 21
     },
     "bypassav": {
-      "github": 20
+      "github": 21
     },
     "elkeid": {
-      "github": 20
+      "github": 21
     },
     "fibratus": {
       "github": 3
     },
     "bestedrofthemarket": {
-      "github": 20
+      "github": 21
     },
     "bluespawn": {
-      "github": 20
+      "github": 21
     },
     "whids": {
-      "github": 20
+      "github": 21
     },
     "telemetrysourcerer": {
-      "github": 20
+      "github": 21
     },
     "driploader": {
-      "github": 20
+      "github": 21
     },
     "imonitor": {
-      "github": 20
+      "github": 21
     },
     "pyramid": {
-      "github": 20
+      "github": 21
     },
     "cyberblue": {
-      "github": 40
+      "github": 42
     },
     "brightintosh": {
-      "github": 20
+      "github": 21
     },
     "rmeye": {
       "github": 14
     },
     "frp": {
-      "github": 20
+      "github": 21
     },
     "nps": {
-      "github": 20
+      "github": 21
     },
     "safeline": {
-      "github": 40
+      "github": 42
     },
     "teleport": {
-      "github": 20
+      "github": 21
     },
     "rathole": {
-      "github": 20
+      "github": 21
     },
     "opensnitch": {
-      "github": 20
+      "github": 21
     },
     "portmaster": {
-      "github": 20
+      "github": 21
     },
     "simplewall": {
-      "github": 20
+      "github": 21
     },
     "ufw-docker": {
-      "github": 20
+      "github": 21
     },
     "lanproxy": {
-      "github": 20
+      "github": 21
     },
     "rethink-app": {
-      "github": 20
+      "github": 21
     },
     "esp-wifi-repeater": {
       "github": 9
@@ -4828,196 +4848,196 @@
       "github": 7
     },
     "osquery": {
-      "github": 20
+      "github": 21
     },
     "fail2ban": {
-      "github": 20
+      "github": 21
     },
     "maltrail": {
-      "github": 20
+      "github": 21
     },
     "watchyourlan": {
-      "github": 20
+      "github": 21
     },
     "ossec-hids": {
-      "github": 20
+      "github": 21
     },
     "pi-alert": {
-      "github": 20
+      "github": 21
     },
     "ipban": {
-      "github": 20
+      "github": 21
     },
     "linux-malware-detect": {
-      "github": 20
+      "github": 21
     },
     "flightsim": {
-      "github": 20
+      "github": 21
     },
     "wazuh-docker": {
-      "github": 27
+      "github": 28
     },
     "ruview": {
-      "github": 20
+      "github": 21
     },
     "uptime-kuma": {
-      "github": 20
+      "github": 21
     },
     "worldmonitor": {
-      "github": 20
+      "github": 21
     },
     "netdata": {
-      "github": 20
+      "github": 21
     },
     "grafana": {
-      "github": 20
+      "github": 21
     },
     "huginn": {
-      "github": 20
+      "github": 21
     },
     "sentry": {
-      "github": 20
+      "github": 21
     },
     "pm2": {
-      "github": 20
+      "github": 21
     },
     "glance": {
-      "github": 20
+      "github": 21
     },
     "glances": {
-      "github": 20
+      "github": 21
     },
     "changedetection-io": {
-      "github": 20
+      "github": 21
     },
     "langfuse": {
-      "github": 20
+      "github": 21
     },
     "signoz": {
-      "github": 20
+      "github": 21
     },
     "influxdb": {
-      "github": 20
+      "github": 21
     },
     "suricata": {
-      "github": 20
+      "github": 21
     },
     "ockam": {
-      "github": 20
+      "github": 21
     },
     "gpg-tui": {
-      "github": 20
+      "github": 21
     },
     "rememory": {
-      "github": 20
+      "github": 21
     },
     "veramo": {
-      "github": 20
+      "github": 21
     },
     "confidential-computing-zoo": {
-      "github": 20
+      "github": 21
     },
     "kms": {
-      "github": 20
+      "github": 21
     },
     "pykmip": {
-      "github": 20
+      "github": 21
     },
     "trustee": {
-      "github": 20
+      "github": 21
     },
     "wazuh": {
-      "github": 40
+      "github": 42
     },
     "lnav": {
-      "github": 20
+      "github": 21
     },
     "graylog2-server": {
-      "github": 40
+      "github": 42
     },
     "scrapydweb": {
-      "github": 20
+      "github": 21
     },
     "datastation": {
-      "github": 20
+      "github": 21
     },
     "nerdlog": {
-      "github": 20
+      "github": 21
     },
     "tirreno": {
-      "github": 20
+      "github": 21
     },
     "advertools": {
-      "github": 20
+      "github": 21
     },
     "lazyjournal": {
-      "github": 20
+      "github": 21
     },
     "thinkphp-gui-tools": {
       "github": 19
     },
     "dae": {
-      "github": 19
+      "github": 20
     },
     "openp2p": {
-      "github": 19
+      "github": 20
     },
     "glorytun": {
-      "github": 19
+      "github": 20
     },
     "candy": {
-      "github": 19
+      "github": 20
     },
     "phishingclub": {
       "github": 4
     },
     "sigma": {
-      "github": 20
+      "github": 21
     },
     "redelk": {
-      "github": 20
+      "github": 21
     },
     "aisoc": {
-      "github": 40
+      "github": 42
     },
     "victorialogs": {
-      "github": 20
+      "github": 21
     },
     "elastdocker": {
-      "github": 20
+      "github": 21
     },
     "matano": {
-      "github": 20
+      "github": 21
     },
     "pfelk": {
-      "github": 20
+      "github": 21
     },
     "agentic-soc-platform": {
-      "github": 40
+      "github": 42
     },
     "shuffle": {
-      "github": 20
+      "github": 21
     },
     "w5": {
-      "github": 20
+      "github": 21
     },
     "see": {
-      "github": 20
+      "github": 21
     },
     "threatingestor": {
-      "github": 20
+      "github": 21
     },
     "utmstack": {
-      "github": 20
+      "github": 21
     },
     "xcyclopedia": {
-      "github": 20
+      "github": 21
     },
     "admyral": {
-      "github": 20
+      "github": 21
     },
     "laravel-soar": {
-      "github": 16
+      "github": 17
     },
     "postee": {
       "github": 8
@@ -5026,40 +5046,40 @@
       "github": 4
     },
     "pangolin": {
-      "github": 20
+      "github": 21
     },
     "casdoor": {
-      "github": 20
+      "github": 21
     },
     "polis": {
-      "github": 20
+      "github": 21
     },
     "maxkey": {
-      "github": 20
+      "github": 21
     },
     "ssoready": {
-      "github": 20
+      "github": 21
     },
     "rauthy": {
-      "github": 20
+      "github": 21
     },
     "hass-oidc-auth": {
-      "github": 20
+      "github": 21
     },
     "aws-google-auth": {
-      "github": 20
+      "github": 21
     },
     "oauth2-server": {
-      "github": 20
+      "github": 21
     },
     "wp-discourse": {
-      "github": 20
+      "github": 21
     },
     "oxauth": {
       "github": 19
     },
     "aspnetsaml": {
-      "github": 20
+      "github": 21
     },
     "hass-openid": {
       "github": 8
@@ -5068,43 +5088,43 @@
       "github": 8
     },
     "esp-steppermotor-server": {
-      "github": 20
+      "github": 21
     },
     "fungen-ai-powered-funscript-generator": {
       "github": 11
     },
     "esp-flexystepper": {
-      "github": 20
+      "github": 21
     },
     "crowdsec": {
-      "github": 46
+      "github": 49
     },
     "bunkerweb": {
-      "github": 20
+      "github": 21
     },
     "modsecurity": {
-      "github": 20
+      "github": 21
     },
     "wafw00f": {
-      "github": 20
+      "github": 21
     },
     "htrace-sh": {
-      "github": 20
+      "github": 21
     },
     "coraza": {
-      "github": 20
+      "github": 21
     },
     "padrino-framework": {
-      "github": 20
+      "github": 21
     },
     "coreruleset": {
-      "github": 20
+      "github": 21
     },
     "sh": {
-      "github": 20
+      "github": 21
     },
     "openrasp": {
-      "github": 20
+      "github": 21
     },
     "whatwaf": {
       "github": 14
@@ -5149,19 +5169,19 @@
       "github": 10
     },
     "hermes-relay": {
-      "github": 18
+      "github": 19
     },
     "herpaderping": {
-      "github": 17
+      "github": 18
     },
     "kql": {
       "github": 4
     },
     "sharelint": {
-      "github": 14
+      "github": 15
     },
     "meshery": {
-      "cncf": 14
+      "cncf": 15
     },
     "rustinel": {
       "github": 4
@@ -5170,19 +5190,19 @@
       "github": 2
     },
     "buji-pac4j": {
-      "github": 12
+      "github": 13
     },
     "play-pac4j": {
-      "github": 12
+      "github": 13
     },
     "rea": {
       "github": 3
     },
     "appwrite": {
-      "github": 11
+      "github": 12
     },
     "git-sim": {
-      "github": 11
+      "github": 12
     },
     "git-ai": {
       "github": 1
@@ -5191,58 +5211,58 @@
       "github": 5
     },
     "opensigner": {
-      "github": 9
+      "github": 10
     },
     "agentic-bug-hunter": {
       "github": 8
     },
     "casvisor": {
-      "github": 9
+      "github": 10
     },
     "terminusdb": {
-      "github": 8
+      "github": 9
     },
     "layerfs": {
-      "github": 8
+      "github": 9
     },
     "device-hub-pro": {
       "github": 5
     },
     "veil": {
-      "github": 7
+      "github": 8
     },
     "airlock": {
-      "github": 7
+      "github": 8
     },
     "bla": {
       "github": 6
     },
     "open-cluster-management": {
-      "cncf": 7
+      "cncf": 8
     },
     "cloudnativepg": {
-      "cncf": 7
+      "cncf": 8
     },
     "node-convict": {
-      "github": 6
+      "github": 7
     },
     "emp3r0r": {
-      "github": 6
+      "github": 7
     },
     "dsh-purge": {
-      "github": 12
+      "github": 14
     },
     "xash3d-fwgs": {
-      "github": 6
+      "github": 7
     },
     "pycryptodome": {
-      "github": 5
+      "github": 6
     },
     "vigil": {
       "github": 1
     },
     "wiretap": {
-      "github": 6
+      "github": 8
     },
     "dsh-jailbreak-workflow": {
       "github": 2
@@ -5251,61 +5271,67 @@
       "github": 1
     },
     "logchef": {
-      "github": 1
+      "github": 2
     },
     "maxxrat": {
+      "github": 2
+    },
+    "patronus-ai": {
+      "github": 1
+    },
+    "mdm-bypass": {
       "github": 1
     }
   },
   "github_stars": {
     "https://github.com/docker-mailserver/docker-mailserver": 18791,
-    "https://github.com/screetsec/TheFatRat": 11705,
-    "https://github.com/Cisco-Talos/clamav": 7900,
-    "https://github.com/Neo23x0/Loki": 3820,
-    "https://github.com/rednaga/APKiD": 2659,
+    "https://github.com/screetsec/TheFatRat": 11718,
+    "https://github.com/Cisco-Talos/clamav": 7932,
+    "https://github.com/Neo23x0/Loki": 3823,
+    "https://github.com/rednaga/APKiD": 2662,
     "https://github.com/illacceptanything/illacceptanything": 1963,
-    "https://github.com/nccgroup/Winpayloads": 1629,
+    "https://github.com/nccgroup/Winpayloads": 1633,
     "https://github.com/tokyoneon/Chimera": 1614,
-    "https://github.com/zelon88/HRConvert2": 1410,
-    "https://github.com/Azure-Samples/AI-Gateway": 1020,
+    "https://github.com/zelon88/HRConvert2": 1411,
+    "https://github.com/Azure-Samples/AI-Gateway": 1019,
     "https://github.com/Azure/apiops": 444,
-    "https://github.com/OWASP/crAPI": 1688,
-    "https://github.com/Cyber-Guy1/API-SecurityEmpire": 1443,
-    "https://github.com/Commando-X/vuln-bank": 1021,
+    "https://github.com/OWASP/crAPI": 1700,
+    "https://github.com/Cyber-Guy1/API-SecurityEmpire": 1442,
+    "https://github.com/Commando-X/vuln-bank": 1020,
     "https://github.com/Checkmarx/capital": 340,
-    "https://github.com/hoppscotch/hoppscotch": 81186,
-    "https://github.com/usebruno/bruno": 48945,
+    "https://github.com/hoppscotch/hoppscotch": 81235,
+    "https://github.com/usebruno/bruno": 49050,
     "https://github.com/httpie/cli": 38769,
-    "https://github.com/MobSF/Mobile-Security-Framework-MobSF": 22569,
-    "https://github.com/Orange-OpenSource/hurl": 19473,
-    "https://github.com/keploy/keploy": 20367,
-    "https://github.com/metersphere/metersphere": 13688,
-    "https://github.com/httpie/http-prompt": 9097,
-    "https://github.com/karatelabs/karate": 9029,
-    "https://github.com/ducaale/xh": 8324,
-    "https://github.com/s0md3v/Arjun": 6481,
+    "https://github.com/MobSF/Mobile-Security-Framework-MobSF": 22625,
+    "https://github.com/Orange-OpenSource/hurl": 19493,
+    "https://github.com/keploy/keploy": 20499,
+    "https://github.com/metersphere/metersphere": 13699,
+    "https://github.com/httpie/http-prompt": 9100,
+    "https://github.com/karatelabs/karate": 9037,
+    "https://github.com/ducaale/xh": 8338,
+    "https://github.com/s0md3v/Arjun": 6488,
     "https://github.com/cypress-io/cypress-realworld-app": 5924,
-    "https://github.com/nsacyber/AppLocker-Guidance": 254,
-    "https://github.com/Infisical/infisical": 34364,
-    "https://github.com/kylemanna/docker-openvpn": 9084,
-    "https://github.com/smallstep/certificates": 9166,
-    "https://github.com/letsencrypt/boulder": 5806,
-    "https://github.com/ly4k/Certipy": 3773,
-    "https://github.com/AutomatedLab/AutomatedLab": 2249,
-    "https://github.com/hwdsl2/openvpn-install": 1771,
-    "https://github.com/cloudflare/circl": 1780,
-    "https://github.com/webprofusion/certify": 1716,
-    "https://github.com/jakehildreth/Locksmith": 1650,
-    "https://github.com/Tongsuo-Project/Tongsuo": 1580,
-    "https://github.com/debops/debops": 1432,
-    "https://github.com/PeculiarVentures/PKI.js": 1407,
-    "https://github.com/SSLMate/certspotter": 1204,
-    "https://github.com/witchan/ios-mcp": 727,
-    "https://github.com/h-mdm/hmdm-server": 583,
-    "https://github.com/h-mdm/hmdm-android": 383,
-    "https://github.com/Asymptote-Labs/agent-beacon": 4543,
-    "https://github.com/drakkan/sftpgo": 12971,
-    "https://github.com/broamski/aws-mfa": 1062,
+    "https://github.com/nsacyber/AppLocker-Guidance": 255,
+    "https://github.com/Infisical/infisical": 34543,
+    "https://github.com/kylemanna/docker-openvpn": 9083,
+    "https://github.com/smallstep/certificates": 9200,
+    "https://github.com/letsencrypt/boulder": 5811,
+    "https://github.com/ly4k/Certipy": 3785,
+    "https://github.com/AutomatedLab/AutomatedLab": 2252,
+    "https://github.com/hwdsl2/openvpn-install": 1772,
+    "https://github.com/cloudflare/circl": 1786,
+    "https://github.com/webprofusion/certify": 1719,
+    "https://github.com/jakehildreth/Locksmith": 1656,
+    "https://github.com/Tongsuo-Project/Tongsuo": 1588,
+    "https://github.com/debops/debops": 1435,
+    "https://github.com/PeculiarVentures/PKI.js": 1408,
+    "https://github.com/SSLMate/certspotter": 1208,
+    "https://github.com/witchan/ios-mcp": 730,
+    "https://github.com/h-mdm/hmdm-server": 589,
+    "https://github.com/h-mdm/hmdm-android": 384,
+    "https://github.com/Asymptote-Labs/agent-beacon": 4593,
+    "https://github.com/drakkan/sftpgo": 12996,
+    "https://github.com/broamski/aws-mfa": 1063,
     "https://github.com/DefGuard/client": 372,
     "https://github.com/venth/aws-adfs": 292,
     "https://github.com/redhook62/adfsmfa": 184,
@@ -5317,227 +5343,227 @@
     "https://github.com/vaamonde/pfsense": 287,
     "https://github.com/PaloAltoNetworks/iron-skillet": 218,
     "https://github.com/vaamonde/opnsense": 152,
-    "https://github.com/warp-tech/warpgate": 8565,
-    "https://github.com/Cloud-Architekt/EntraOps": 370,
+    "https://github.com/warp-tech/warpgate": 8614,
+    "https://github.com/Cloud-Architekt/EntraOps": 371,
     "https://github.com/GoogleCloudPlatform/jit-groups": 293,
     "https://github.com/cyberark/epv-api-scripts": 256,
     "https://github.com/Cloud-Architekt/AzurePrivilegedIAM": 222,
-    "https://github.com/restic/restic": 38046,
-    "https://github.com/duplicati/duplicati": 15362,
-    "https://github.com/kopia/kopia": 15141,
-    "https://github.com/borgbackup/borg": 14063,
-    "https://github.com/nextcloud/all-in-one": 10978,
-    "https://github.com/velero-io/velero": 10414,
-    "https://github.com/BlueMatthew/WechatExporter": 8750,
-    "https://github.com/elasticsearch-dump/elasticsearch-dump": 7948,
-    "https://github.com/databasus/databasus": 9487,
-    "https://github.com/XayahSuSuSu/Android-DataBackup": 7727,
-    "https://github.com/nicotsx/zerobyte": 7550,
-    "https://github.com/mtkennerly/ludusavi": 6759,
+    "https://github.com/restic/restic": 38301,
+    "https://github.com/duplicati/duplicati": 15378,
+    "https://github.com/kopia/kopia": 15215,
+    "https://github.com/borgbackup/borg": 14173,
+    "https://github.com/nextcloud/all-in-one": 11001,
+    "https://github.com/velero-io/velero": 10426,
+    "https://github.com/BlueMatthew/WechatExporter": 8781,
+    "https://github.com/elasticsearch-dump/elasticsearch-dump": 7947,
+    "https://github.com/databasus/databasus": 9529,
+    "https://github.com/XayahSuSuSu/Android-DataBackup": 7740,
+    "https://github.com/nicotsx/zerobyte": 7576,
+    "https://github.com/mtkennerly/ludusavi": 6805,
     "https://github.com/spatie/laravel-backup": 6027,
-    "https://github.com/gogs/gogs": 48055,
-    "https://github.com/GitoxideLabs/gitoxide": 12272,
-    "https://github.com/libgit2/libgit2": 10664,
-    "https://github.com/jupytext/jupytext": 7289,
-    "https://github.com/clearml/clearml": 6987,
-    "https://github.com/hbons/SparkleShare": 5009,
-    "https://github.com/iflytek/skillhub": 5594,
-    "https://github.com/libgit2/libgit2sharp": 3476,
-    "https://github.com/Ataraxy-Labs/sem": 3711,
-    "https://github.com/radian-software/straight.el": 3034,
+    "https://github.com/gogs/gogs": 48078,
+    "https://github.com/GitoxideLabs/gitoxide": 12297,
+    "https://github.com/libgit2/libgit2": 10684,
+    "https://github.com/jupytext/jupytext": 7291,
+    "https://github.com/clearml/clearml": 6995,
+    "https://github.com/hbons/SparkleShare": 5010,
+    "https://github.com/iflytek/skillhub": 5623,
+    "https://github.com/libgit2/libgit2sharp": 3482,
+    "https://github.com/Ataraxy-Labs/sem": 3753,
+    "https://github.com/radian-software/straight.el": 3035,
     "https://github.com/jupyter/nbdime": 2848,
-    "https://github.com/docmd-io/docmd": 2596,
+    "https://github.com/docmd-io/docmd": 2617,
     "https://github.com/elfshaker/elfshaker": 2340,
     "https://github.com/jelmer/dulwich": 2281,
-    "https://github.com/harness/harness": 39138,
-    "https://github.com/jenkinsci/jenkins": 26863,
-    "https://github.com/dagger/dagger": 16735,
-    "https://github.com/auchenberg/volkswagen": 15472,
-    "https://github.com/openshift/origin": 8695,
-    "https://github.com/concourse/concourse": 7948,
-    "https://github.com/gocd/gocd": 7444,
-    "https://github.com/Flagsmith/flagsmith": 10582,
-    "https://github.com/buildbot/buildbot": 5495,
-    "https://github.com/TheLartians/ModernCppStarter": 5421,
-    "https://github.com/SamKirkland/FTP-Deploy-Action": 5354,
-    "https://github.com/ovh/cds": 4855,
-    "https://github.com/infracost/infracost": 12652,
+    "https://github.com/harness/harness": 39182,
+    "https://github.com/jenkinsci/jenkins": 26875,
+    "https://github.com/dagger/dagger": 16874,
+    "https://github.com/auchenberg/volkswagen": 15474,
+    "https://github.com/openshift/origin": 8697,
+    "https://github.com/concourse/concourse": 7952,
+    "https://github.com/gocd/gocd": 7446,
+    "https://github.com/Flagsmith/flagsmith": 10558,
+    "https://github.com/buildbot/buildbot": 5497,
+    "https://github.com/TheLartians/ModernCppStarter": 5422,
+    "https://github.com/SamKirkland/FTP-Deploy-Action": 5361,
+    "https://github.com/ovh/cds": 4853,
+    "https://github.com/infracost/infracost": 12660,
     "https://github.com/isno/theByteBook": 8549,
-    "https://github.com/opencost/opencost": 6861,
-    "https://github.com/vantage-sh/ec2instances.info": 5788,
-    "https://github.com/robusta-dev/krr": 4813,
-    "https://github.com/Teevity/ice": 2866,
-    "https://github.com/openmeterio/openmeter": 2503,
-    "https://github.com/hystax/optscale": 2269,
-    "https://github.com/gocrane/crane": 2071,
-    "https://github.com/infracost/vscode-infracost": 1833,
-    "https://github.com/towardsthecloud/cloudburn": 1800,
-    "https://github.com/valqore/valqore": 1553,
+    "https://github.com/opencost/opencost": 6878,
+    "https://github.com/vantage-sh/ec2instances.info": 5789,
+    "https://github.com/robusta-dev/krr": 4817,
+    "https://github.com/Teevity/ice": 2865,
+    "https://github.com/openmeterio/openmeter": 2511,
+    "https://github.com/hystax/optscale": 2274,
+    "https://github.com/gocrane/crane": 2074,
+    "https://github.com/infracost/vscode-infracost": 1835,
+    "https://github.com/towardsthecloud/cloudburn": 1799,
+    "https://github.com/valqore/valqore": 1549,
     "https://github.com/mivano/azure-cost-cli": 1124,
     "https://github.com/openops-cloud/openops": 1089,
-    "https://github.com/WerWolv/ImHex": 56399,
-    "https://github.com/astral-sh/ruff": 52106,
-    "https://github.com/koalaman/shellcheck": 40520,
-    "https://github.com/tirth8205/code-review-graph": 33242,
-    "https://github.com/realm/SwiftLint": 19826,
-    "https://github.com/nikic/PHP-Parser": 17475,
-    "https://github.com/semgrep/semgrep": 18404,
+    "https://github.com/WerWolv/ImHex": 56484,
+    "https://github.com/astral-sh/ruff": 52274,
+    "https://github.com/koalaman/shellcheck": 40622,
+    "https://github.com/tirth8205/code-review-graph": 33322,
+    "https://github.com/realm/SwiftLint": 19833,
+    "https://github.com/nikic/PHP-Parser": 17473,
+    "https://github.com/semgrep/semgrep": 18567,
     "https://github.com/facebook/infer": 15729,
-    "https://github.com/Konloch/bytecode-viewer": 15737,
-    "https://github.com/ast-grep/ast-grep": 17159,
-    "https://github.com/phpstan/phpstan": 14182,
-    "https://github.com/PHP-CS-Fixer/PHP-CS-Fixer": 13584,
-    "https://github.com/alibaba/nacos": 33590,
-    "https://github.com/apolloconfig/apollo": 29831,
-    "https://github.com/saltstack/salt": 15814,
+    "https://github.com/Konloch/bytecode-viewer": 15747,
+    "https://github.com/ast-grep/ast-grep": 17256,
+    "https://github.com/phpstan/phpstan": 14188,
+    "https://github.com/PHP-CS-Fixer/PHP-CS-Fixer": 13585,
+    "https://github.com/alibaba/nacos": 33612,
+    "https://github.com/apolloconfig/apollo": 29839,
+    "https://github.com/saltstack/salt": 15817,
     "https://github.com/apache/zookeeper": 12857,
     "https://github.com/fleetdm/fleet": 7166,
-    "https://github.com/pyinfra-dev/pyinfra": 6175,
+    "https://github.com/pyinfra-dev/pyinfra": 6187,
     "https://github.com/dynaconf/dynaconf": 4341,
-    "https://github.com/purpleidea/mgmt": 4366,
-    "https://github.com/knadh/koanf": 4259,
-    "https://github.com/zerebos/ghostty-config": 4372,
-    "https://github.com/Jia-Ethan/codex-keysmith": 4850,
-    "https://github.com/rust-cli/config-rs": 3231,
-    "https://github.com/habitat-sh/habitat": 2754,
+    "https://github.com/purpleidea/mgmt": 4372,
+    "https://github.com/knadh/koanf": 4262,
+    "https://github.com/zerebos/ghostty-config": 4375,
+    "https://github.com/Jia-Ethan/codex-keysmith": 4864,
+    "https://github.com/rust-cli/config-rs": 3234,
+    "https://github.com/habitat-sh/habitat": 2753,
     "https://github.com/phillipberndt/autorandr": 2715,
     "https://github.com/kcl-lang/kcl": 2458,
-    "https://github.com/telekom-security/tpotce": 9882,
-    "https://github.com/cowrie/cowrie": 6839,
-    "https://github.com/hacklcx/HFish": 4564,
-    "https://github.com/beelzebub-labs/beelzebub": 2314,
-    "https://github.com/GoSecure/pyrdp": 1791,
-    "https://github.com/jaksi/sshesame": 1783,
-    "https://github.com/mushorg/conpot": 1561,
-    "https://github.com/cossacklabs/acra": 1509,
-    "https://github.com/honeytrap/honeytrap": 1313,
-    "https://github.com/seccome/Ehoney": 1272,
-    "https://github.com/markets/invisible_captcha": 1254,
+    "https://github.com/telekom-security/tpotce": 9918,
+    "https://github.com/cowrie/cowrie": 6995,
+    "https://github.com/hacklcx/HFish": 4571,
+    "https://github.com/beelzebub-labs/beelzebub": 2327,
+    "https://github.com/GoSecure/pyrdp": 1792,
+    "https://github.com/jaksi/sshesame": 1785,
+    "https://github.com/mushorg/conpot": 1565,
+    "https://github.com/cossacklabs/acra": 1511,
+    "https://github.com/honeytrap/honeytrap": 1315,
+    "https://github.com/seccome/Ehoney": 1271,
+    "https://github.com/markets/invisible_captcha": 1255,
     "https://github.com/yunginnanet/HellPot": 1179,
-    "https://github.com/R00tS3c/DDOS-RootSec": 1080,
-    "https://github.com/gitleaks/gitleaks": 31983,
-    "https://github.com/dsrhaslab/lazyfs": 253,
+    "https://github.com/R00tS3c/DDOS-RootSec": 1082,
+    "https://github.com/gitleaks/gitleaks": 32212,
+    "https://github.com/dsrhaslab/lazyfs": 254,
     "https://github.com/PaperMtn/gitlab-watchman": 207,
-    "https://github.com/matro7sh/BypassAV": 3499,
-    "https://github.com/bytedance/Elkeid": 2715,
+    "https://github.com/matro7sh/BypassAV": 3501,
+    "https://github.com/bytedance/Elkeid": 2716,
     "https://github.com/rabbitstack/fibratus": 2536,
-    "https://github.com/Xacone/BestEdrOfTheMarket": 1589,
-    "https://github.com/ION28/BLUESPAWN": 1356,
-    "https://github.com/0xrawsec/whids": 1324,
+    "https://github.com/Xacone/BestEdrOfTheMarket": 1591,
+    "https://github.com/ION28/BLUESPAWN": 1355,
+    "https://github.com/0xrawsec/whids": 1323,
     "https://github.com/jthuraisamy/TelemetrySourcerer": 867,
     "https://github.com/xuanxuan0/DripLoader": 837,
-    "https://github.com/wecooperate/iMonitor": 832,
+    "https://github.com/wecooperate/iMonitor": 831,
     "https://github.com/naksyn/Pyramid": 787,
     "https://github.com/cyberblu3s/CyberBlue": 580,
-    "https://github.com/niklasr22/BrightIntosh": 570,
+    "https://github.com/niklasr22/BrightIntosh": 571,
     "https://github.com/RoomaSec/RmEye": 532,
-    "https://github.com/fatedier/frp": 111229,
-    "https://github.com/ehang-io/nps": 34259,
-    "https://github.com/chaitin/SafeLine": 23677,
-    "https://github.com/gravitational/teleport": 21217,
-    "https://github.com/rathole-org/rathole": 14589,
-    "https://github.com/evilsocket/opensnitch": 14444,
-    "https://github.com/safing/portmaster": 14508,
-    "https://github.com/henrypp/simplewall": 9514,
-    "https://github.com/chaifeng/ufw-docker": 6894,
-    "https://github.com/ffay/lanproxy": 5843,
-    "https://github.com/pfsense/pfsense": 5824,
-    "https://github.com/celzero/rethink-app": 6166,
+    "https://github.com/fatedier/frp": 111334,
+    "https://github.com/ehang-io/nps": 34253,
+    "https://github.com/chaitin/SafeLine": 23744,
+    "https://github.com/gravitational/teleport": 21234,
+    "https://github.com/rathole-org/rathole": 14617,
+    "https://github.com/evilsocket/opensnitch": 14476,
+    "https://github.com/safing/portmaster": 14567,
+    "https://github.com/henrypp/simplewall": 9569,
+    "https://github.com/chaifeng/ufw-docker": 6898,
+    "https://github.com/ffay/lanproxy": 5841,
+    "https://github.com/pfsense/pfsense": 5829,
+    "https://github.com/celzero/rethink-app": 6207,
     "https://github.com/martin-ger/esp_wifi_repeater": 5261,
     "https://github.com/crazy-max/WindowsSpyBlocker": 5203,
-    "https://github.com/osquery/osquery": 23891,
-    "https://github.com/fail2ban/fail2ban": 19315,
-    "https://github.com/stamparm/maltrail": 8696,
-    "https://github.com/aceberg/WatchYourLAN": 7682,
-    "https://github.com/ossec/ossec-hids": 5087,
-    "https://github.com/pucherot/Pi.Alert": 2784,
-    "https://github.com/DigitalRuby/IPBan": 2247,
-    "https://github.com/rfxn/linux-malware-detect": 1587,
+    "https://github.com/osquery/osquery": 23927,
+    "https://github.com/fail2ban/fail2ban": 19396,
+    "https://github.com/stamparm/maltrail": 8705,
+    "https://github.com/aceberg/WatchYourLAN": 7686,
+    "https://github.com/ossec/ossec-hids": 5093,
+    "https://github.com/pucherot/Pi.Alert": 2785,
+    "https://github.com/DigitalRuby/IPBan": 2255,
+    "https://github.com/rfxn/linux-malware-detect": 1594,
     "https://github.com/alphasoc/flightsim": 1364,
-    "https://github.com/wazuh/wazuh-docker": 1225,
-    "https://github.com/ruvnet/RuView": 108009,
-    "https://github.com/louislam/uptime-kuma": 95772,
-    "https://github.com/koala73/worldmonitor": 95919,
-    "https://github.com/netdata/netdata": 81975,
-    "https://github.com/grafana/grafana": 78644,
-    "https://github.com/prometheus/prometheus": 68479,
-    "https://github.com/huginn/huginn": 50849,
-    "https://github.com/getsentry/sentry": 46017,
-    "https://github.com/Unitech/pm2": 43344,
-    "https://github.com/glanceapp/glance": 38740,
-    "https://github.com/nicolargo/glances": 34125,
-    "https://github.com/dgtlmoon/changedetection.io": 36570,
-    "https://github.com/langfuse/langfuse": 38883,
-    "https://github.com/SigNoz/signoz": 32873,
-    "https://github.com/influxdata/influxdb": 31875,
-    "https://github.com/OISF/suricata": 7062,
+    "https://github.com/wazuh/wazuh-docker": 1233,
+    "https://github.com/ruvnet/RuView": 110689,
+    "https://github.com/louislam/uptime-kuma": 96013,
+    "https://github.com/koala73/worldmonitor": 96334,
+    "https://github.com/netdata/netdata": 82072,
+    "https://github.com/grafana/grafana": 78629,
+    "https://github.com/prometheus/prometheus": 68497,
+    "https://github.com/huginn/huginn": 50935,
+    "https://github.com/getsentry/sentry": 46065,
+    "https://github.com/Unitech/pm2": 43350,
+    "https://github.com/glanceapp/glance": 38830,
+    "https://github.com/nicolargo/glances": 34150,
+    "https://github.com/dgtlmoon/changedetection.io": 36718,
+    "https://github.com/langfuse/langfuse": 39146,
+    "https://github.com/SigNoz/signoz": 32913,
+    "https://github.com/influxdata/influxdb": 31924,
+    "https://github.com/OISF/suricata": 7095,
     "https://github.com/build-trust/ockam": 4650,
     "https://github.com/orhun/gpg-tui": 1786,
     "https://github.com/eljojo/rememory": 1525,
-    "https://github.com/decentralized-identity/veramo": 547,
+    "https://github.com/decentralized-identity/veramo": 548,
     "https://github.com/intel/confidential-computing-zoo": 369,
-    "https://github.com/Cosmian/kms": 386,
-    "https://github.com/OpenKMIP/PyKMIP": 299,
-    "https://github.com/confidential-containers/trustee": 211,
-    "https://github.com/wazuh/wazuh": 18342,
-    "https://github.com/tstack/lnav": 10864,
-    "https://github.com/Graylog2/graylog2-server": 8198,
-    "https://github.com/my8100/scrapydweb": 3405,
-    "https://github.com/multiprocessio/datastation": 2945,
-    "https://github.com/dimonomid/nerdlog": 1598,
-    "https://github.com/tirrenotechnologies/tirreno": 1608,
-    "https://github.com/eliasdabbas/advertools": 1513,
-    "https://github.com/Lifailon/lazyjournal": 1471,
+    "https://github.com/Cosmian/kms": 389,
+    "https://github.com/OpenKMIP/PyKMIP": 300,
+    "https://github.com/confidential-containers/trustee": 212,
+    "https://github.com/wazuh/wazuh": 18483,
+    "https://github.com/tstack/lnav": 10871,
+    "https://github.com/Graylog2/graylog2-server": 8200,
+    "https://github.com/my8100/scrapydweb": 3406,
+    "https://github.com/multiprocessio/datastation": 2944,
+    "https://github.com/dimonomid/nerdlog": 1605,
+    "https://github.com/tirrenotechnologies/tirreno": 1611,
+    "https://github.com/eliasdabbas/advertools": 1519,
+    "https://github.com/Lifailon/lazyjournal": 1473,
     "https://github.com/bewhale/thinkphp_gui_tools": 793,
-    "https://github.com/daeuniverse/dae": 6561,
+    "https://github.com/daeuniverse/dae": 6574,
     "https://github.com/openp2p-cn/openp2p": 2058,
     "https://github.com/angt/glorytun": 773,
     "https://github.com/lanthora/candy": 688,
     "https://github.com/phishingclub/phishingclub": 247,
-    "https://github.com/SigmaHQ/sigma": 11767,
-    "https://github.com/outflanknl/RedELK": 2698,
-    "https://github.com/beenuar/AiSOC": 9277,
-    "https://github.com/VictoriaMetrics/VictoriaLogs": 2648,
-    "https://github.com/sherifabdlnaby/elastdocker": 2066,
-    "https://github.com/matanolabs/matano": 1712,
-    "https://github.com/pfelk/pfelk": 1227,
-    "https://github.com/FunnyWolf/agentic-soc-platform": 1263,
-    "https://github.com/Shuffle/Shuffle": 2530,
-    "https://github.com/w5teams/w5": 1543,
-    "https://github.com/myide/see": 1475,
-    "https://github.com/pedramamini/ThreatIngestor": 936,
-    "https://github.com/utmstack/UTMStack": 606,
-    "https://github.com/strontic/xcyclopedia": 492,
-    "https://github.com/Hey-Telo/admyral": 338,
+    "https://github.com/SigmaHQ/sigma": 11847,
+    "https://github.com/outflanknl/RedELK": 2702,
+    "https://github.com/beenuar/AiSOC": 9747,
+    "https://github.com/VictoriaMetrics/VictoriaLogs": 2698,
+    "https://github.com/sherifabdlnaby/elastdocker": 2068,
+    "https://github.com/matanolabs/matano": 1714,
+    "https://github.com/pfelk/pfelk": 1228,
+    "https://github.com/FunnyWolf/agentic-soc-platform": 1265,
+    "https://github.com/Shuffle/Shuffle": 2541,
+    "https://github.com/w5teams/w5": 1542,
+    "https://github.com/myide/see": 1474,
+    "https://github.com/pedramamini/ThreatIngestor": 937,
+    "https://github.com/utmstack/UTMStack": 614,
+    "https://github.com/strontic/xcyclopedia": 493,
+    "https://github.com/Hey-Telo/admyral": 339,
     "https://github.com/guanguans/laravel-soar": 222,
     "https://github.com/aquasecurity/postee": 204,
     "https://github.com/digitranslab/allama": 199,
-    "https://github.com/fosrl/pangolin": 24351,
-    "https://github.com/casdoor/casdoor": 15138,
-    "https://github.com/ory/polis": 2274,
-    "https://github.com/dromara/MaxKey": 2008,
-    "https://github.com/ssoready/ssoready": 1533,
-    "https://github.com/sebadob/rauthy": 1557,
-    "https://github.com/christiaangoossens/hass-oidc-auth": 1210,
+    "https://github.com/fosrl/pangolin": 24432,
+    "https://github.com/casdoor/casdoor": 15179,
+    "https://github.com/ory/polis": 2276,
+    "https://github.com/dromara/MaxKey": 2010,
+    "https://github.com/ssoready/ssoready": 1534,
+    "https://github.com/sebadob/rauthy": 1583,
+    "https://github.com/christiaangoossens/hass-oidc-auth": 1217,
     "https://github.com/cevoaustralia/aws-google-auth": 548,
     "https://github.com/jobmission/oauth2-server": 545,
-    "https://github.com/discourse/wp-discourse": 545,
+    "https://github.com/discourse/wp-discourse": 544,
     "https://github.com/GluuFederation/oxAuth": 421,
-    "https://github.com/jitbit/AspNetSaml": 415,
+    "https://github.com/jitbit/AspNetSaml": 417,
     "https://github.com/cavefire/hass-openid": 210,
     "https://github.com/cuongdevjs/reactjs-social-login": 184,
-    "https://github.com/pkerspe/ESP-StepperMotor-Server": 291,
+    "https://github.com/pkerspe/ESP-StepperMotor-Server": 292,
     "https://github.com/ack00gar/FunGen-AI-Powered-Funscript-Generator": 206,
     "https://github.com/pkerspe/ESP-FlexyStepper": 182,
-    "https://github.com/crowdsecurity/crowdsec": 16217,
-    "https://github.com/bunkerity/bunkerweb": 11429,
-    "https://github.com/owasp-modsecurity/ModSecurity": 9925,
-    "https://github.com/EnableSecurity/wafw00f": 6632,
-    "https://github.com/trimstray/htrace.sh": 3866,
-    "https://github.com/corazawaf/coraza": 4129,
-    "https://github.com/padrino/padrino-framework": 3395,
-    "https://github.com/coreruleset/coreruleset": 3418,
-    "https://github.com/kejilion/sh": 3630,
+    "https://github.com/crowdsecurity/crowdsec": 16385,
+    "https://github.com/bunkerity/bunkerweb": 11541,
+    "https://github.com/owasp-modsecurity/ModSecurity": 9931,
+    "https://github.com/EnableSecurity/wafw00f": 6635,
+    "https://github.com/trimstray/htrace.sh": 3867,
+    "https://github.com/corazawaf/coraza": 4152,
+    "https://github.com/padrino/padrino-framework": 3396,
+    "https://github.com/coreruleset/coreruleset": 3431,
+    "https://github.com/kejilion/sh": 3637,
     "https://github.com/baidu/openrasp": 2993,
     "https://github.com/Ekultek/WhatWaf": 2935,
     "https://github.com/pathwaycom/llm-app": 58842,
@@ -5554,38 +5580,40 @@
     "https://github.com/cyberark/FuzzyAI": 1588,
     "https://github.com/uber/ADR": 2155,
     "https://github.com/Codename-11/hermes-relay": 487,
-    "https://github.com/jxy-s/herpaderping": 1223,
+    "https://github.com/jxy-s/herpaderping": 1225,
     "https://github.com/LearningKijo/KQL": 491,
-    "https://github.com/jasonzhang06-source/sharelint": 393,
+    "https://github.com/jasonzhang06-source/sharelint": 394,
     "https://github.com/Karib0u/rustinel": 507,
     "https://github.com/Murmele/Gittyup": 2294,
     "https://github.com/bujiio/buji-pac4j": 497,
     "https://github.com/pac4j/play-pac4j": 412,
     "https://github.com/morluto/rea": 388540,
-    "https://github.com/appwrite/appwrite": 59116,
-    "https://github.com/initialcommit-com/git-sim": 4711,
+    "https://github.com/appwrite/appwrite": 59530,
+    "https://github.com/initialcommit-com/git-sim": 4712,
     "https://github.com/feder-cr/git-ai": 2387,
     "https://github.com/aixisstudio/Snitch": 819,
-    "https://github.com/openfort-xyz/opensigner": 167,
+    "https://github.com/openfort-xyz/opensigner": 171,
     "https://github.com/awarexone/Agentic-Bug-Hunter": 6374,
-    "https://github.com/casvisor/casvisor": 1522,
-    "https://github.com/meta/infer": 15799,
-    "https://github.com/terminusdb/terminusdb": 3506,
-    "https://github.com/Ephemeral-AI-Lab/layerfs": 3353,
+    "https://github.com/casvisor/casvisor": 1531,
+    "https://github.com/meta/infer": 15804,
+    "https://github.com/terminusdb/terminusdb": 3515,
+    "https://github.com/Ephemeral-AI-Lab/layerfs": 3542,
     "https://github.com/gitemre/device-hub-pro": 199,
-    "https://github.com/lemonadesaltbagel/veil": 376,
-    "https://github.com/lemonadesaltbagel/airlock": 573,
+    "https://github.com/lemonadesaltbagel/veil": 377,
+    "https://github.com/lemonadesaltbagel/airlock": 574,
     "https://github.com/qybaihe/bla": 9066,
     "https://github.com/mozilla/node-convict": 2370,
-    "https://github.com/jm33-m0/emp3r0r": 2301,
-    "https://github.com/kingcharleslzy-ai/dsh-purge": 20795,
-    "https://github.com/FWGS/xash3d-fwgs": 3033,
-    "https://github.com/Legrandin/pycryptodome": 3307,
+    "https://github.com/jm33-m0/emp3r0r": 2311,
+    "https://github.com/kingcharleslzy-ai/dsh-purge": 22699,
+    "https://github.com/FWGS/xash3d-fwgs": 3053,
+    "https://github.com/Legrandin/pycryptodome": 3308,
     "https://github.com/Vigil-SOC/vigil": 461,
-    "https://github.com/aixisstudio/Wiretap": 1192,
+    "https://github.com/aixisstudio/Wiretap": 1217,
     "https://github.com/Minglink/dsh-jailbreak-workflow": 3075,
     "https://github.com/ThreatDefence/agentic-attack-detections": 2380,
-    "https://github.com/mr-karan/logchef": 961,
-    "https://github.com/GoutamHX/MAXXRAT": 152
+    "https://github.com/mr-karan/logchef": 971,
+    "https://github.com/GoutamHX/MAXXRAT": 155,
+    "https://github.com/parkeroleg/patronus-ai": 459,
+    "https://github.com/Beigelunatackle61/mdm-bypass": 209
   }
 }

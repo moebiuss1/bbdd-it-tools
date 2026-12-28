@@ -34,7 +34,7 @@ sources:
 - https://en.wikipedia.org/wiki/ModSecurity
 - https://github.com/owasp-modsecurity/ModSecurity
 first_added: 2026-08-14
-last_verified: '2026-12-21'
+last_verified: '2026-12-28'
 logo: /logos/modsecurity.png
 needs_review: false
 ---

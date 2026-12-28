@@ -417,15 +417,11 @@
   "wave": []
  },
  "extrahop-revealx": {
-  "mq": [
-   "Network Detection and Response",
-   "Network Detection and Response 29 May"
-  ],
+  "mq": [],
   "name": "ExtraHop RevealX",
   "peer_markets": [],
   "slug": "extrahop-revealx",
   "wave": [
-   "Network Analysis And Visibility",
    "Network Analysis And Visibility Solutions",
    "Network Analysis and Visibility"
   ]
@@ -778,8 +774,7 @@
   "peer_markets": [],
   "slug": "snyk",
   "wave": [
-   "Agentic Development Security Tools",
-   "report"
+   "Agentic Development Security Tools"
   ]
  },
  "sonarqube": {
@@ -791,20 +786,6 @@
   "peer_markets": [],
   "slug": "sonarqube",
   "wave": []
- },
- "splunk-itsi": {
-  "mq": [
-   "Security Information and Event Management"
-  ],
-  "name": "Splunk IT Service Intelligence (ITSI)",
-  "peer_markets": [
-   "observability-platforms",
-   "security-information-event-management"
-  ],
-  "slug": "splunk-itsi",
-  "wave": [
-   "Security Analytics Platforms"
-  ]
  },
  "tenable-one": {
   "mq": [
@@ -851,6 +832,7 @@
   "peer_markets": [],
   "slug": "versa-networks",
   "wave": [
+   "Enterprise Firewall Solutions",
    "Secure Access Service Edge Solutions",
    "Zero Trust Edge Solution"
   ]
